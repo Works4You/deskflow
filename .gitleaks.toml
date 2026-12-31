@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Works4You
+# SPDX-License-Identifier: MIT
+
 title = "Gitleaks configuration for deskflow"
 
 [extend]

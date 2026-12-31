@@ -1,3 +1,6 @@
+# SPDX-FileCopyrightText: 2026 Works4You
+# SPDX-License-Identifier: MIT
+
 repos:
   - repo: https://github.com/gitleaks/gitleaks
     rev: v8.30.1
